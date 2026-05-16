@@ -1,0 +1,23 @@
+@media screen  and (max-width:768px) {
+  .meta-strip {
+width: 85%;
+  
+    bottom: 15px;
+  p{
+    font-weight: 400 !important;
+        font-size: 0.8rem;
+
+  }
+  }
+  .imgg{
+    min-height: 400px !important;
+  }
+ 
+.another{
+
+  width: 100% !important;
+}
+.nav-item span{
+  display: block !important;
+}
+}

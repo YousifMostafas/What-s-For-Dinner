@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --main-color: #ff6900;
+}
+
+.main-color {
+  color: var(--main-color);
+}
+.nav-icon {
+  background-color: var(--main-color);
+  width: 48px;
+  height: 48px;
+}
+/* navbar */
+.navbar {
+  border-color: #ffedd4 !important;
+}
+.dishes {
+  background-color: #fffbea;
+}
+.nav-avatar {
+  width: 38px;
+  height: 38px;
+  border-color: var(--main-color) !important;
+}
+.nav-item i:hover {
+  color: var(--main-color) !important;
+  transition: all 0.3s ease;
+}
+/* main */
+.text-main {
+  color: var(--main-color) !important;
+}
+.bg-main {
+  background-color: var(--main-color) !important;
+}
+.border-main {
+  border-color: var(--main-color) !important;
+}
+.dish{
+  height: 690px;
+  overflow: auto;
+}
+.dish::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dish::-webkit-scrollbar-track {
+  background: #fff1f0;
+  border-radius: 10px;
+}
+
+.dish::-webkit-scrollbar-thumb {
+  background: #FFDBD2;
+  border-radius: 10px;
+}
+.rating-badge {
+  top: 18px;
+  left: 18px;
+}
+.meta-strip {
+  width: 90%;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 25px !important;
+}
+
+.tab-btn.active {
+  color: var(--main-color) !important;
+  border-bottom: 3px solid var(--main-color);
+}
+.picn {
+  width: 40px;
+  height: 40px;
+}
+.number {
+  width: 20px;
+  height: 20px;
+}
+.tab {
+  height: 320px !important ;
+  overflow: auto !important ;
+  background-color: #fffaec;
+}
+.tab::-webkit-scrollbar {
+  width: 5px;
+}
+
+.tab::-webkit-scrollbar-track {
+  background: #fff1f0;
+  border-radius: 10px;
+}
+
+.tab::-webkit-scrollbar-thumb {
+  background: #FFDBD2;
+  border-radius: 10px;
+}
+.bg-icon {
+  background: #fdebd2;
+  transition: all 0.3s ease;
+}
+
+.bg-icon:hover {
+  background-color: #ffd6a7;
+}
+.another {
+  width: 30% ;
+  transition: all 0.3s ease;
+  background: linear-gradient( to right , #FF6900 , #FB2C36);
+}
+
+.another:hover {
+  scale: 1.1;
+  background: linear-gradient( to right , #F44700, #E7000A);
+}
+.big-number{
+  height: 50px;
+  min-width: 50px;
+  background-color: var(--main-color);
+}
+.cube{
+  color: #E60076;
+}
+.bg-cube{
+  background-color: #FCE7F3;
+}
+.leaf{
+  color: #00A63E;
+}
+.bg-leaf{
+  background-color: #DBFCE7;
+}
+.cal{
+  color:#F54900;
+}
+.bg-cal{
+  background-color: #FFEDD4;
+}
+.carb{
+  color: #D08700;
+}
